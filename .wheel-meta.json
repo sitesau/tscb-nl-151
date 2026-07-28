@@ -1,0 +1,18 @@
+{
+  "wheel_id": 140,
+  "structure": "umbrella",
+  "slug": "tscb-nl-151",
+  "project": "seo-company-brisbane-34f6e59e157070645c13d590e74bdd188cbce7a4",
+  "parent_t1_ref": "tscb-nl-001",
+  "node_role": "buffer",
+  "money_target": "theseocompanybrisbane.com.au",
+  "primary_kw": "seo company brisbane",
+  "intended_url": "http://seo-company-brisbane-34f6e59e157070645c13d590e74bdd188cbce7a4.s3-website-ap-southeast-2.amazonaws.com/index.html",
+  "links": [
+    {
+      "target_url": "https://brisbane-seo-company-guide.netlify.app",
+      "anchor": "seo company brisbane",
+      "rel": "follow"
+    }
+  ]
+}
